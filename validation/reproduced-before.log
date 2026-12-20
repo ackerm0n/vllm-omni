@@ -1,0 +1,30 @@
+W1220 15:57:44.833000 44814 <env>/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+FFF                                                                      [100%]
+=================================== FAILURES ===================================
+__________________________ test_rank_without_encoder ___________________________
+<probes>/test_12062_behavior.py:13: in test_rank_without_encoder
+    assert resolve(pipe, 2).stacks == ()
+           ^^^^^^^^^^^^^^^^
+<probes>/test_12062_behavior.py:6: in resolve
+    return resolve_offload_plan(pipe, _config({"text_encoder"}, resident_layers_by_component={"text_encoder": count})).encoders[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vllm_omni/diffusion/offloader/plan_resolver.py:538: in resolve_offload_plan
+    stacks = _resolve_encoder_stacks(module, path, declaration, config, explicit=explicit)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vllm_omni/diffusion/offloader/plan_resolver.py:399: in _resolve_encoder_stacks
+    raise ValueError(
+E   ValueError: resident_layers=2 was requested for text encoder 'text_encoder', but none of its resolved stacks match resident_encoder_block_attrs
+__________________________ test_whole_module_request ___________________________
+<probes>/test_12062_behavior.py:19: in test_whole_module_request
+    with pytest.raises(ValueError,match="resident_layers"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+_____________________________ test_old_positional ______________________________
+<probes>/test_12062_behavior.py:25: in test_old_positional
+    assert plan.encoder_dlo_weight_replication == allowed
+E   AssertionError: assert frozenset() == frozenset({'text_encoder'})
+E     
+E     Extra items in the right set:
+E     'text_encoder'
+E     Use -v to get more diff
+3 failed in 0.21s

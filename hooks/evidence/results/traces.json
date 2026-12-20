@@ -1,0 +1,1832 @@
+[
+  {
+    "k": 0,
+    "input_id": 0,
+    "input_sha256": "33bb782c9340683f137b691854374061461057de2112fb4083e3142a8352432a",
+    "sha256": "23db247b58de0023492199fa60a7da591e1cbddd696442f0704408e9b02da385",
+    "max_abs_diff": 0.0,
+    "hook_calls": {
+      "pre_forward": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "post_forward": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "prefetch_layer": [
+        {
+          "layer": 0,
+          "non_blocking": false
+        },
+        {
+          "layer": 1,
+          "non_blocking": true
+        },
+        {
+          "layer": 2,
+          "non_blocking": true
+        },
+        {
+          "layer": 3,
+          "non_blocking": true
+        },
+        {
+          "layer": 4,
+          "non_blocking": true
+        },
+        {
+          "layer": 5,
+          "non_blocking": true
+        },
+        {
+          "layer": 6,
+          "non_blocking": true
+        },
+        {
+          "layer": 7,
+          "non_blocking": true
+        },
+        {
+          "layer": 8,
+          "non_blocking": true
+        },
+        {
+          "layer": 9,
+          "non_blocking": true
+        },
+        {
+          "layer": 10,
+          "non_blocking": true
+        },
+        {
+          "layer": 11,
+          "non_blocking": true
+        },
+        {
+          "layer": 12,
+          "non_blocking": true
+        },
+        {
+          "layer": 13,
+          "non_blocking": true
+        },
+        {
+          "layer": 14,
+          "non_blocking": true
+        },
+        {
+          "layer": 15,
+          "non_blocking": true
+        },
+        {
+          "layer": 16,
+          "non_blocking": true
+        },
+        {
+          "layer": 17,
+          "non_blocking": true
+        },
+        {
+          "layer": 18,
+          "non_blocking": true
+        },
+        {
+          "layer": 19,
+          "non_blocking": true
+        },
+        {
+          "layer": 20,
+          "non_blocking": true
+        },
+        {
+          "layer": 21,
+          "non_blocking": true
+        },
+        {
+          "layer": 22,
+          "non_blocking": true
+        },
+        {
+          "layer": 23,
+          "non_blocking": true
+        },
+        {
+          "layer": 24,
+          "non_blocking": true
+        },
+        {
+          "layer": 25,
+          "non_blocking": true
+        },
+        {
+          "layer": 26,
+          "non_blocking": true
+        },
+        {
+          "layer": 27,
+          "non_blocking": true
+        },
+        {
+          "layer": 28,
+          "non_blocking": true
+        },
+        {
+          "layer": 29,
+          "non_blocking": true
+        },
+        {
+          "layer": 30,
+          "non_blocking": true
+        },
+        {
+          "layer": 31,
+          "non_blocking": true
+        },
+        {
+          "layer": 32,
+          "non_blocking": true
+        },
+        {
+          "layer": 33,
+          "non_blocking": true
+        },
+        {
+          "layer": 34,
+          "non_blocking": true
+        },
+        {
+          "layer": 35,
+          "non_blocking": true
+        },
+        {
+          "layer": 36,
+          "non_blocking": true
+        },
+        {
+          "layer": 37,
+          "non_blocking": true
+        },
+        {
+          "layer": 38,
+          "non_blocking": true
+        },
+        {
+          "layer": 39,
+          "non_blocking": true
+        },
+        {
+          "layer": 40,
+          "non_blocking": true
+        },
+        {
+          "layer": 41,
+          "non_blocking": true
+        },
+        {
+          "layer": 42,
+          "non_blocking": true
+        },
+        {
+          "layer": 43,
+          "non_blocking": true
+        },
+        {
+          "layer": 44,
+          "non_blocking": true
+        },
+        {
+          "layer": 45,
+          "non_blocking": true
+        },
+        {
+          "layer": 46,
+          "non_blocking": true
+        },
+        {
+          "layer": 47,
+          "non_blocking": true
+        },
+        {
+          "layer": 48,
+          "non_blocking": true
+        },
+        {
+          "layer": 49,
+          "non_blocking": true
+        },
+        {
+          "layer": 0,
+          "non_blocking": true
+        }
+      ]
+    },
+    "cpu_copies": [
+      {
+        "layer": 0,
+        "bytes": 32768
+      },
+      {
+        "layer": 1,
+        "bytes": 32768
+      },
+      {
+        "layer": 2,
+        "bytes": 32768
+      },
+      {
+        "layer": 3,
+        "bytes": 32768
+      },
+      {
+        "layer": 4,
+        "bytes": 32768
+      },
+      {
+        "layer": 5,
+        "bytes": 32768
+      },
+      {
+        "layer": 6,
+        "bytes": 32768
+      },
+      {
+        "layer": 7,
+        "bytes": 32768
+      },
+      {
+        "layer": 8,
+        "bytes": 32768
+      },
+      {
+        "layer": 9,
+        "bytes": 32768
+      },
+      {
+        "layer": 10,
+        "bytes": 32768
+      },
+      {
+        "layer": 11,
+        "bytes": 32768
+      },
+      {
+        "layer": 12,
+        "bytes": 32768
+      },
+      {
+        "layer": 13,
+        "bytes": 32768
+      },
+      {
+        "layer": 14,
+        "bytes": 32768
+      },
+      {
+        "layer": 15,
+        "bytes": 32768
+      },
+      {
+        "layer": 16,
+        "bytes": 32768
+      },
+      {
+        "layer": 17,
+        "bytes": 32768
+      },
+      {
+        "layer": 18,
+        "bytes": 32768
+      },
+      {
+        "layer": 19,
+        "bytes": 32768
+      },
+      {
+        "layer": 20,
+        "bytes": 32768
+      },
+      {
+        "layer": 21,
+        "bytes": 32768
+      },
+      {
+        "layer": 22,
+        "bytes": 32768
+      },
+      {
+        "layer": 23,
+        "bytes": 32768
+      },
+      {
+        "layer": 24,
+        "bytes": 32768
+      },
+      {
+        "layer": 25,
+        "bytes": 32768
+      },
+      {
+        "layer": 26,
+        "bytes": 32768
+      },
+      {
+        "layer": 27,
+        "bytes": 32768
+      },
+      {
+        "layer": 28,
+        "bytes": 32768
+      },
+      {
+        "layer": 29,
+        "bytes": 32768
+      },
+      {
+        "layer": 30,
+        "bytes": 32768
+      },
+      {
+        "layer": 31,
+        "bytes": 32768
+      },
+      {
+        "layer": 32,
+        "bytes": 32768
+      },
+      {
+        "layer": 33,
+        "bytes": 32768
+      },
+      {
+        "layer": 34,
+        "bytes": 32768
+      },
+      {
+        "layer": 35,
+        "bytes": 32768
+      },
+      {
+        "layer": 36,
+        "bytes": 32768
+      },
+      {
+        "layer": 37,
+        "bytes": 32768
+      },
+      {
+        "layer": 38,
+        "bytes": 32768
+      },
+      {
+        "layer": 39,
+        "bytes": 32768
+      },
+      {
+        "layer": 40,
+        "bytes": 32768
+      },
+      {
+        "layer": 41,
+        "bytes": 32768
+      },
+      {
+        "layer": 42,
+        "bytes": 32768
+      },
+      {
+        "layer": 43,
+        "bytes": 32768
+      },
+      {
+        "layer": 44,
+        "bytes": 32768
+      },
+      {
+        "layer": 45,
+        "bytes": 32768
+      },
+      {
+        "layer": 46,
+        "bytes": 32768
+      },
+      {
+        "layer": 47,
+        "bytes": 32768
+      },
+      {
+        "layer": 48,
+        "bytes": 32768
+      },
+      {
+        "layer": 49,
+        "bytes": 32768
+      },
+      {
+        "layer": 0,
+        "bytes": 32768
+      }
+    ]
+  },
+  {
+    "k": 0,
+    "input_id": 1,
+    "input_sha256": "c333be41340ce7991b6a86cfd4ed39a1b3fdb57d2ca444923d8a7c4b39c47890",
+    "sha256": "dbe56de77557ec7f7b95731905d9b250eb1e124756abdff796ff8fcbbcc0e90f",
+    "max_abs_diff": 0.0,
+    "hook_calls": {
+      "pre_forward": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "post_forward": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "prefetch_layer": [
+        {
+          "layer": 0,
+          "non_blocking": false
+        },
+        {
+          "layer": 1,
+          "non_blocking": true
+        },
+        {
+          "layer": 2,
+          "non_blocking": true
+        },
+        {
+          "layer": 3,
+          "non_blocking": true
+        },
+        {
+          "layer": 4,
+          "non_blocking": true
+        },
+        {
+          "layer": 5,
+          "non_blocking": true
+        },
+        {
+          "layer": 6,
+          "non_blocking": true
+        },
+        {
+          "layer": 7,
+          "non_blocking": true
+        },
+        {
+          "layer": 8,
+          "non_blocking": true
+        },
+        {
+          "layer": 9,
+          "non_blocking": true
+        },
+        {
+          "layer": 10,
+          "non_blocking": true
+        },
+        {
+          "layer": 11,
+          "non_blocking": true
+        },
+        {
+          "layer": 12,
+          "non_blocking": true
+        },
+        {
+          "layer": 13,
+          "non_blocking": true
+        },
+        {
+          "layer": 14,
+          "non_blocking": true
+        },
+        {
+          "layer": 15,
+          "non_blocking": true
+        },
+        {
+          "layer": 16,
+          "non_blocking": true
+        },
+        {
+          "layer": 17,
+          "non_blocking": true
+        },
+        {
+          "layer": 18,
+          "non_blocking": true
+        },
+        {
+          "layer": 19,
+          "non_blocking": true
+        },
+        {
+          "layer": 20,
+          "non_blocking": true
+        },
+        {
+          "layer": 21,
+          "non_blocking": true
+        },
+        {
+          "layer": 22,
+          "non_blocking": true
+        },
+        {
+          "layer": 23,
+          "non_blocking": true
+        },
+        {
+          "layer": 24,
+          "non_blocking": true
+        },
+        {
+          "layer": 25,
+          "non_blocking": true
+        },
+        {
+          "layer": 26,
+          "non_blocking": true
+        },
+        {
+          "layer": 27,
+          "non_blocking": true
+        },
+        {
+          "layer": 28,
+          "non_blocking": true
+        },
+        {
+          "layer": 29,
+          "non_blocking": true
+        },
+        {
+          "layer": 30,
+          "non_blocking": true
+        },
+        {
+          "layer": 31,
+          "non_blocking": true
+        },
+        {
+          "layer": 32,
+          "non_blocking": true
+        },
+        {
+          "layer": 33,
+          "non_blocking": true
+        },
+        {
+          "layer": 34,
+          "non_blocking": true
+        },
+        {
+          "layer": 35,
+          "non_blocking": true
+        },
+        {
+          "layer": 36,
+          "non_blocking": true
+        },
+        {
+          "layer": 37,
+          "non_blocking": true
+        },
+        {
+          "layer": 38,
+          "non_blocking": true
+        },
+        {
+          "layer": 39,
+          "non_blocking": true
+        },
+        {
+          "layer": 40,
+          "non_blocking": true
+        },
+        {
+          "layer": 41,
+          "non_blocking": true
+        },
+        {
+          "layer": 42,
+          "non_blocking": true
+        },
+        {
+          "layer": 43,
+          "non_blocking": true
+        },
+        {
+          "layer": 44,
+          "non_blocking": true
+        },
+        {
+          "layer": 45,
+          "non_blocking": true
+        },
+        {
+          "layer": 46,
+          "non_blocking": true
+        },
+        {
+          "layer": 47,
+          "non_blocking": true
+        },
+        {
+          "layer": 48,
+          "non_blocking": true
+        },
+        {
+          "layer": 49,
+          "non_blocking": true
+        },
+        {
+          "layer": 0,
+          "non_blocking": true
+        }
+      ]
+    },
+    "cpu_copies": [
+      {
+        "layer": 0,
+        "bytes": 32768
+      },
+      {
+        "layer": 1,
+        "bytes": 32768
+      },
+      {
+        "layer": 2,
+        "bytes": 32768
+      },
+      {
+        "layer": 3,
+        "bytes": 32768
+      },
+      {
+        "layer": 4,
+        "bytes": 32768
+      },
+      {
+        "layer": 5,
+        "bytes": 32768
+      },
+      {
+        "layer": 6,
+        "bytes": 32768
+      },
+      {
+        "layer": 7,
+        "bytes": 32768
+      },
+      {
+        "layer": 8,
+        "bytes": 32768
+      },
+      {
+        "layer": 9,
+        "bytes": 32768
+      },
+      {
+        "layer": 10,
+        "bytes": 32768
+      },
+      {
+        "layer": 11,
+        "bytes": 32768
+      },
+      {
+        "layer": 12,
+        "bytes": 32768
+      },
+      {
+        "layer": 13,
+        "bytes": 32768
+      },
+      {
+        "layer": 14,
+        "bytes": 32768
+      },
+      {
+        "layer": 15,
+        "bytes": 32768
+      },
+      {
+        "layer": 16,
+        "bytes": 32768
+      },
+      {
+        "layer": 17,
+        "bytes": 32768
+      },
+      {
+        "layer": 18,
+        "bytes": 32768
+      },
+      {
+        "layer": 19,
+        "bytes": 32768
+      },
+      {
+        "layer": 20,
+        "bytes": 32768
+      },
+      {
+        "layer": 21,
+        "bytes": 32768
+      },
+      {
+        "layer": 22,
+        "bytes": 32768
+      },
+      {
+        "layer": 23,
+        "bytes": 32768
+      },
+      {
+        "layer": 24,
+        "bytes": 32768
+      },
+      {
+        "layer": 25,
+        "bytes": 32768
+      },
+      {
+        "layer": 26,
+        "bytes": 32768
+      },
+      {
+        "layer": 27,
+        "bytes": 32768
+      },
+      {
+        "layer": 28,
+        "bytes": 32768
+      },
+      {
+        "layer": 29,
+        "bytes": 32768
+      },
+      {
+        "layer": 30,
+        "bytes": 32768
+      },
+      {
+        "layer": 31,
+        "bytes": 32768
+      },
+      {
+        "layer": 32,
+        "bytes": 32768
+      },
+      {
+        "layer": 33,
+        "bytes": 32768
+      },
+      {
+        "layer": 34,
+        "bytes": 32768
+      },
+      {
+        "layer": 35,
+        "bytes": 32768
+      },
+      {
+        "layer": 36,
+        "bytes": 32768
+      },
+      {
+        "layer": 37,
+        "bytes": 32768
+      },
+      {
+        "layer": 38,
+        "bytes": 32768
+      },
+      {
+        "layer": 39,
+        "bytes": 32768
+      },
+      {
+        "layer": 40,
+        "bytes": 32768
+      },
+      {
+        "layer": 41,
+        "bytes": 32768
+      },
+      {
+        "layer": 42,
+        "bytes": 32768
+      },
+      {
+        "layer": 43,
+        "bytes": 32768
+      },
+      {
+        "layer": 44,
+        "bytes": 32768
+      },
+      {
+        "layer": 45,
+        "bytes": 32768
+      },
+      {
+        "layer": 46,
+        "bytes": 32768
+      },
+      {
+        "layer": 47,
+        "bytes": 32768
+      },
+      {
+        "layer": 48,
+        "bytes": 32768
+      },
+      {
+        "layer": 49,
+        "bytes": 32768
+      },
+      {
+        "layer": 0,
+        "bytes": 32768
+      }
+    ]
+  },
+  {
+    "k": 0,
+    "input_id": 2,
+    "input_sha256": "cb9c51616ae67b8ebb9837456a7b5b7895abd1ebaf3dae62f9b447cb9e125936",
+    "sha256": "071901916d99b616ec3391eb160ac25c1def644a0e195fac66b309869147a7ef",
+    "max_abs_diff": 0.0,
+    "hook_calls": {
+      "pre_forward": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "post_forward": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "prefetch_layer": [
+        {
+          "layer": 0,
+          "non_blocking": false
+        },
+        {
+          "layer": 1,
+          "non_blocking": true
+        },
+        {
+          "layer": 2,
+          "non_blocking": true
+        },
+        {
+          "layer": 3,
+          "non_blocking": true
+        },
+        {
+          "layer": 4,
+          "non_blocking": true
+        },
+        {
+          "layer": 5,
+          "non_blocking": true
+        },
+        {
+          "layer": 6,
+          "non_blocking": true
+        },
+        {
+          "layer": 7,
+          "non_blocking": true
+        },
+        {
+          "layer": 8,
+          "non_blocking": true
+        },
+        {
+          "layer": 9,
+          "non_blocking": true
+        },
+        {
+          "layer": 10,
+          "non_blocking": true
+        },
+        {
+          "layer": 11,
+          "non_blocking": true
+        },
+        {
+          "layer": 12,
+          "non_blocking": true
+        },
+        {
+          "layer": 13,
+          "non_blocking": true
+        },
+        {
+          "layer": 14,
+          "non_blocking": true
+        },
+        {
+          "layer": 15,
+          "non_blocking": true
+        },
+        {
+          "layer": 16,
+          "non_blocking": true
+        },
+        {
+          "layer": 17,
+          "non_blocking": true
+        },
+        {
+          "layer": 18,
+          "non_blocking": true
+        },
+        {
+          "layer": 19,
+          "non_blocking": true
+        },
+        {
+          "layer": 20,
+          "non_blocking": true
+        },
+        {
+          "layer": 21,
+          "non_blocking": true
+        },
+        {
+          "layer": 22,
+          "non_blocking": true
+        },
+        {
+          "layer": 23,
+          "non_blocking": true
+        },
+        {
+          "layer": 24,
+          "non_blocking": true
+        },
+        {
+          "layer": 25,
+          "non_blocking": true
+        },
+        {
+          "layer": 26,
+          "non_blocking": true
+        },
+        {
+          "layer": 27,
+          "non_blocking": true
+        },
+        {
+          "layer": 28,
+          "non_blocking": true
+        },
+        {
+          "layer": 29,
+          "non_blocking": true
+        },
+        {
+          "layer": 30,
+          "non_blocking": true
+        },
+        {
+          "layer": 31,
+          "non_blocking": true
+        },
+        {
+          "layer": 32,
+          "non_blocking": true
+        },
+        {
+          "layer": 33,
+          "non_blocking": true
+        },
+        {
+          "layer": 34,
+          "non_blocking": true
+        },
+        {
+          "layer": 35,
+          "non_blocking": true
+        },
+        {
+          "layer": 36,
+          "non_blocking": true
+        },
+        {
+          "layer": 37,
+          "non_blocking": true
+        },
+        {
+          "layer": 38,
+          "non_blocking": true
+        },
+        {
+          "layer": 39,
+          "non_blocking": true
+        },
+        {
+          "layer": 40,
+          "non_blocking": true
+        },
+        {
+          "layer": 41,
+          "non_blocking": true
+        },
+        {
+          "layer": 42,
+          "non_blocking": true
+        },
+        {
+          "layer": 43,
+          "non_blocking": true
+        },
+        {
+          "layer": 44,
+          "non_blocking": true
+        },
+        {
+          "layer": 45,
+          "non_blocking": true
+        },
+        {
+          "layer": 46,
+          "non_blocking": true
+        },
+        {
+          "layer": 47,
+          "non_blocking": true
+        },
+        {
+          "layer": 48,
+          "non_blocking": true
+        },
+        {
+          "layer": 49,
+          "non_blocking": true
+        },
+        {
+          "layer": 0,
+          "non_blocking": true
+        }
+      ]
+    },
+    "cpu_copies": [
+      {
+        "layer": 0,
+        "bytes": 32768
+      },
+      {
+        "layer": 1,
+        "bytes": 32768
+      },
+      {
+        "layer": 2,
+        "bytes": 32768
+      },
+      {
+        "layer": 3,
+        "bytes": 32768
+      },
+      {
+        "layer": 4,
+        "bytes": 32768
+      },
+      {
+        "layer": 5,
+        "bytes": 32768
+      },
+      {
+        "layer": 6,
+        "bytes": 32768
+      },
+      {
+        "layer": 7,
+        "bytes": 32768
+      },
+      {
+        "layer": 8,
+        "bytes": 32768
+      },
+      {
+        "layer": 9,
+        "bytes": 32768
+      },
+      {
+        "layer": 10,
+        "bytes": 32768
+      },
+      {
+        "layer": 11,
+        "bytes": 32768
+      },
+      {
+        "layer": 12,
+        "bytes": 32768
+      },
+      {
+        "layer": 13,
+        "bytes": 32768
+      },
+      {
+        "layer": 14,
+        "bytes": 32768
+      },
+      {
+        "layer": 15,
+        "bytes": 32768
+      },
+      {
+        "layer": 16,
+        "bytes": 32768
+      },
+      {
+        "layer": 17,
+        "bytes": 32768
+      },
+      {
+        "layer": 18,
+        "bytes": 32768
+      },
+      {
+        "layer": 19,
+        "bytes": 32768
+      },
+      {
+        "layer": 20,
+        "bytes": 32768
+      },
+      {
+        "layer": 21,
+        "bytes": 32768
+      },
+      {
+        "layer": 22,
+        "bytes": 32768
+      },
+      {
+        "layer": 23,
+        "bytes": 32768
+      },
+      {
+        "layer": 24,
+        "bytes": 32768
+      },
+      {
+        "layer": 25,
+        "bytes": 32768
+      },
+      {
+        "layer": 26,
+        "bytes": 32768
+      },
+      {
+        "layer": 27,
+        "bytes": 32768
+      },
+      {
+        "layer": 28,
+        "bytes": 32768
+      },
+      {
+        "layer": 29,
+        "bytes": 32768
+      },
+      {
+        "layer": 30,
+        "bytes": 32768
+      },
+      {
+        "layer": 31,
+        "bytes": 32768
+      },
+      {
+        "layer": 32,
+        "bytes": 32768
+      },
+      {
+        "layer": 33,
+        "bytes": 32768
+      },
+      {
+        "layer": 34,
+        "bytes": 32768
+      },
+      {
+        "layer": 35,
+        "bytes": 32768
+      },
+      {
+        "layer": 36,
+        "bytes": 32768
+      },
+      {
+        "layer": 37,
+        "bytes": 32768
+      },
+      {
+        "layer": 38,
+        "bytes": 32768
+      },
+      {
+        "layer": 39,
+        "bytes": 32768
+      },
+      {
+        "layer": 40,
+        "bytes": 32768
+      },
+      {
+        "layer": 41,
+        "bytes": 32768
+      },
+      {
+        "layer": 42,
+        "bytes": 32768
+      },
+      {
+        "layer": 43,
+        "bytes": 32768
+      },
+      {
+        "layer": 44,
+        "bytes": 32768
+      },
+      {
+        "layer": 45,
+        "bytes": 32768
+      },
+      {
+        "layer": 46,
+        "bytes": 32768
+      },
+      {
+        "layer": 47,
+        "bytes": 32768
+      },
+      {
+        "layer": 48,
+        "bytes": 32768
+      },
+      {
+        "layer": 49,
+        "bytes": 32768
+      },
+      {
+        "layer": 0,
+        "bytes": 32768
+      }
+    ]
+  },
+  {
+    "k": 44,
+    "input_id": 0,
+    "input_sha256": "33bb782c9340683f137b691854374061461057de2112fb4083e3142a8352432a",
+    "sha256": "23db247b58de0023492199fa60a7da591e1cbddd696442f0704408e9b02da385",
+    "max_abs_diff": 0.0,
+    "hook_calls": {
+      "pre_forward": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "post_forward": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "prefetch_layer": [
+        {
+          "layer": 44,
+          "non_blocking": false
+        },
+        {
+          "layer": 45,
+          "non_blocking": true
+        },
+        {
+          "layer": 46,
+          "non_blocking": true
+        },
+        {
+          "layer": 47,
+          "non_blocking": true
+        },
+        {
+          "layer": 48,
+          "non_blocking": true
+        },
+        {
+          "layer": 49,
+          "non_blocking": true
+        },
+        {
+          "layer": 44,
+          "non_blocking": true
+        }
+      ]
+    },
+    "cpu_copies": [
+      {
+        "layer": 44,
+        "bytes": 32768
+      },
+      {
+        "layer": 45,
+        "bytes": 32768
+      },
+      {
+        "layer": 46,
+        "bytes": 32768
+      },
+      {
+        "layer": 47,
+        "bytes": 32768
+      },
+      {
+        "layer": 48,
+        "bytes": 32768
+      },
+      {
+        "layer": 49,
+        "bytes": 32768
+      },
+      {
+        "layer": 44,
+        "bytes": 32768
+      }
+    ]
+  },
+  {
+    "k": 44,
+    "input_id": 1,
+    "input_sha256": "c333be41340ce7991b6a86cfd4ed39a1b3fdb57d2ca444923d8a7c4b39c47890",
+    "sha256": "dbe56de77557ec7f7b95731905d9b250eb1e124756abdff796ff8fcbbcc0e90f",
+    "max_abs_diff": 0.0,
+    "hook_calls": {
+      "pre_forward": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "post_forward": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "prefetch_layer": [
+        {
+          "layer": 44,
+          "non_blocking": false
+        },
+        {
+          "layer": 45,
+          "non_blocking": true
+        },
+        {
+          "layer": 46,
+          "non_blocking": true
+        },
+        {
+          "layer": 47,
+          "non_blocking": true
+        },
+        {
+          "layer": 48,
+          "non_blocking": true
+        },
+        {
+          "layer": 49,
+          "non_blocking": true
+        },
+        {
+          "layer": 44,
+          "non_blocking": true
+        }
+      ]
+    },
+    "cpu_copies": [
+      {
+        "layer": 44,
+        "bytes": 32768
+      },
+      {
+        "layer": 45,
+        "bytes": 32768
+      },
+      {
+        "layer": 46,
+        "bytes": 32768
+      },
+      {
+        "layer": 47,
+        "bytes": 32768
+      },
+      {
+        "layer": 48,
+        "bytes": 32768
+      },
+      {
+        "layer": 49,
+        "bytes": 32768
+      },
+      {
+        "layer": 44,
+        "bytes": 32768
+      }
+    ]
+  },
+  {
+    "k": 44,
+    "input_id": 2,
+    "input_sha256": "cb9c51616ae67b8ebb9837456a7b5b7895abd1ebaf3dae62f9b447cb9e125936",
+    "sha256": "071901916d99b616ec3391eb160ac25c1def644a0e195fac66b309869147a7ef",
+    "max_abs_diff": 0.0,
+    "hook_calls": {
+      "pre_forward": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "post_forward": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "prefetch_layer": [
+        {
+          "layer": 44,
+          "non_blocking": false
+        },
+        {
+          "layer": 45,
+          "non_blocking": true
+        },
+        {
+          "layer": 46,
+          "non_blocking": true
+        },
+        {
+          "layer": 47,
+          "non_blocking": true
+        },
+        {
+          "layer": 48,
+          "non_blocking": true
+        },
+        {
+          "layer": 49,
+          "non_blocking": true
+        },
+        {
+          "layer": 44,
+          "non_blocking": true
+        }
+      ]
+    },
+    "cpu_copies": [
+      {
+        "layer": 44,
+        "bytes": 32768
+      },
+      {
+        "layer": 45,
+        "bytes": 32768
+      },
+      {
+        "layer": 46,
+        "bytes": 32768
+      },
+      {
+        "layer": 47,
+        "bytes": 32768
+      },
+      {
+        "layer": 48,
+        "bytes": 32768
+      },
+      {
+        "layer": 49,
+        "bytes": 32768
+      },
+      {
+        "layer": 44,
+        "bytes": 32768
+      }
+    ]
+  }
+]

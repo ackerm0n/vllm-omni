@@ -1,0 +1,9 @@
+W1220 16:11:20.152000 51920 <env>/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+........................................................................ [ 36%]
+.............................................s..ss.s.................... [ 72%]
+......................................................                   [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/diffusion/offloader/test_backend_plan_contract.py:116: CUDA required for real transfer/residency coverage
+SKIPPED [2] tests/diffusion/offloader/test_backend_plan_contract.py:143: CUDA required for real transfer/residency coverage
+SKIPPED [1] tests/diffusion/offloader/test_backend_plan_contract.py:172: CUDA required for real transfer/residency coverage
+194 passed, 4 skipped in 1.59s

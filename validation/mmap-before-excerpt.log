@@ -1,0 +1,7 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_ TestDistributedComponentSelection.test_resident_encoder_materializes_fused_and_transformed_mmap_weights _
+tests/diffusion/offloader/test_distributed_layerwise_backend.py:3769: in test_resident_encoder_materializes_fused_and_transformed_mmap_weights
+    assert torch.equal(layers[0].weight, expected)
+E   assert False
+1 failed in 0.18s
