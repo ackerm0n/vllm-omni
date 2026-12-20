@@ -90,4 +90,4 @@ targets += ["tests/diffusion/models/minimax_h3/test_minimax_h3_dlo_lifecycle.py:
 targets += ["tests/diffusion/models/minimax_h3/test_minimax_h3_dlo_lifecycle.py::"+s for s in ("test_manual_component_failure_forces_retained_cache_release","test_manual_component_offload_failure_forces_retained_cache_release")]
 if "test_encoder_resident_layers_survive_repeated_staging" in (root/"tests/diffusion/models/minimax_h3/test_minimax_h3_dlo_lifecycle.py").read_text():
     targets += ["tests/diffusion/models/minimax_h3/test_minimax_h3_dlo_lifecycle.py::test_encoder_resident_layers_survive_repeated_staging"]
-raise SystemExit(pytest.main(['-o','addopts=', '-o','asyncio_default_fixture_loop_scope=function','--strict-markers', '--strict-config', '--confcutdir=tests/diffusion', '-p','no:cacheprovider','-q', '-rs',*(sys.argv[1:] or targets)]))
+raise SystemExit(pytest.main(['-c', str(root / 'pyproject.toml'), '-o','addopts=', '-o','asyncio_default_fixture_loop_scope=function','--strict-markers', '--strict-config', '--confcutdir=tests/diffusion', '-p','no:cacheprovider','-q', '-rs',*(sys.argv[1:] or targets)]))

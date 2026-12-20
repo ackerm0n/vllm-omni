@@ -10,7 +10,7 @@ Source revisions on [the PR branch](https://github.com/vllm-project/vllm-omni/pu
 
 The three probes in `test_12062_behavior.py` cover an unloaded rank, positive residency without a block plan, and a legacy positional `OffloadPlan` argument. Six extra cases in `test_cpu_lifecycle.py` use a small BF16 encoder with two vision blocks, 50 text layers and 0, 44 or 50 resident text layers. They exercise two backends, multiple inputs, an interrupted stage and teardown. They do not load checkpoints, generate images, run accelerator kernels or establish throughput. Log paths are shortened to `<env>` and `<probes>`.
 
-A further regression checked an encoder loaded from a local safetensors file. Before the fix at `7257b62c`, the [fused weight assertion failed](mmap-before-excerpt.log). The updated backend materializes checkpoint slices and applies deferred transforms before a resident block is used. The regression is part of the 194 cases above.
+A further regression checked an encoder loaded from a local safetensors file. On the earlier candidate `7257b62c`, the [fused weight assertion failed](mmap-before-excerpt.log). The updated backend materializes checkpoint slices and applies deferred transforms before a resident block is used. The regression is part of the 194 cases above.
 
 ## Reproduction
 
@@ -30,7 +30,7 @@ python -B "$checks/local_cpu.py" "$checks/test_12062_behavior.py" "$checks/test_
 
 On a separate checkout at `f3e34eb6`, pass only `"$checks/test_12062_behavior.py"` to the harness to reproduce the three failures. On upstream `b839226c`, run `H3_EXPECT_REJECTION=1 python -B "$checks/local_cpu.py" "$checks/test_cpu_lifecycle.py"` to check that the old parser rejects a nonzero text count.
 
-The harness bypasses package initialization and the global test setup. It substitutes unavailable vLLM imports, CPU platform interfaces and a minimal pipeline class. It reads the plan, component declarations and stage methods from the tested checkout. It imports the actual encoder module, hook and offload code. The mixed test simulates a second rank. Repository CI with vLLM, multiple devices and real transfers is separate.
+The harness bypasses package initialization and the global test setup. It substitutes unavailable vLLM imports, CPU platform interfaces and a minimal pipeline class. It reads the plan, component declarations and stage methods from the tested checkout. It imports the actual encoder module, hook and offload code. The harness explicitly selects the checkout's pytest configuration so probes outside the checkout can reuse the same markers. The mixed test simulates a second rank. Repository CI with vLLM, multiple devices and real transfers is separate.
 
 With the project's regular development environment, the key new checks can also run without the harness.
 
